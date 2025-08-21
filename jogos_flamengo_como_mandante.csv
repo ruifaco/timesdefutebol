@@ -1,0 +1,371 @@
+ID,rodada,data,hora,dia,mandante,visitante,formacao_mandante,formacao_visitante,tecnico_mandante,tecnico_visitante,vencedor,arena,mandante_placar,visitante_placar,mandante_estado,visitante_estado,estado_vencedor
+3,1,2003-03-30,16:00,Domingo,Flamengo,Coritiba,,,,,-,maracana,1,1,RJ,PR,-
+48,3,2003-04-13,18:00,Domingo,Flamengo,Fluminense,,,,,Flamengo,maracana,4,1,RJ,RJ,RJ
+51,5,2003-04-19,18:00,Sabado,Flamengo,Santos,,,,,Santos,maracana,0,2,RJ,SP,SP
+73,7,2003-05-03,16:00,Sabado,Flamengo,Vitoria,,,,,Flamengo,maracana,2,1,RJ,BA,RJ
+107,9,2003-05-18,18:00,Domingo,Flamengo,Guarani,,,,,-,maracana,1,1,RJ,SP,-
+144,12,2003-04-18,20:30,Sexta-feira,Flamengo,Cruzeiro,,,,,Flamengo,maracana,3,0,RJ,MG,RJ
+172,15,2003-06-28,18:00,Sabado,Flamengo,Figueirense,,,,,Figueirense,maracana,0,2,RJ,SC,SC
+199,17,2003-07-09,20:30,Quarta-feira,Flamengo,Juventude,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+217,19,2003-07-16,20:30,Quarta-feira,Flamengo,Fortaleza,,,,,Fortaleza,maracana,0,2,RJ,CE,CE
+250,21,2003-07-24,20:30,Quinta-feira,Flamengo,Internacional,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+258,22,2003-07-27,16:00,Domingo,Flamengo,Sao Paulo,,,,,-,maracana,1,1,RJ,SP,-
+285,24,2003-08-07,20:30,Quinta-feira,Flamengo,Bahia,,,,,Flamengo,maracana,6,0,RJ,BA,RJ
+313,27,2003-08-20,20:30,Quarta-feira,Flamengo,Sao Caetano,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+344,29,2003-08-31,16:00,Domingo,Flamengo,Corinthians,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+372,31,2003-09-21,18:00,Domingo,Flamengo,Goias,,,,,-,maracana,1,1,RJ,GO,-
+387,33,2003-09-27,18:00,Sabado,Flamengo,Athletico-PR,,,,,Flamengo,maracana,2,1,RJ,PR,RJ
+407,34,2003-10-05,18:00,Domingo,Flamengo,Parana,,,,,Parana,maracana,0,3,RJ,PR,PR
+430,36,2003-10-12,18:00,Domingo,Flamengo,Vasco,,,,,Flamengo,maracana,2,1,RJ,RJ,RJ
+435,37,2003-10-18,18:00,Sabado,Flamengo,Paysandu,,,,,Flamengo,maracana,2,0,RJ,PA,RJ
+467,39,2003-10-26,18:00,Domingo,Flamengo,Gremio,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+491,41,2003-11-06,21:30,Quinta-feira,Flamengo,Atletico-MG,,,,,Flamengo,maracana,3,2,RJ,MG,RJ
+509,43,2003-11-22,18:00,Sabado,Flamengo,Criciuma,,,,,Flamengo,maracana,1,0,RJ,SC,RJ
+536,45,2003-12-07,16:00,Domingo,Flamengo,Ponte Preta,,,,,-,maracana,1,1,RJ,SP,-
+565,2,2004-04-24,16:00,Sabado,Flamengo,Ponte Preta,,,,,-,raulino de oliveira,0,0,RJ,SP,-
+593,4,2004-05-02,16:00,Domingo,Flamengo,Sao Caetano,,,,,-,raulino de oliveira,1,1,RJ,SP,-
+616,6,2004-05-16,16:00,Domingo,Flamengo,Internacional,,,,,Internacional,raulino de oliveira,1,2,RJ,RS,RS
+630,7,2004-05-23,16:00,Domingo,Flamengo,Fluminense,,,,,Fluminense,maracana,1,2,RJ,RJ,RJ
+659,9,2004-06-13,18:00,Domingo,Flamengo,Athletico-PR,,,,,Flamengo,raulino de oliveira,3,0,RJ,PR,RJ
+675,11,2004-06-26,18:00,Sabado,Flamengo,Figueirense,,,,,Figueirense,raulino de oliveira,0,3,RJ,SC,SC
+695,12,2004-07-04,18:00,Domingo,Flamengo,Paysandu,,,,,Flamengo,raulino de oliveira,4,1,RJ,PA,RJ
+713,14,2004-07-10,16:00,Sabado,Flamengo,Vasco,,,,,Vasco,maracana,0,1,RJ,RJ,RJ
+739,16,2004-07-17,18:00,Sabado,Flamengo,Juventude,,,,,Juventude,raulino de oliveira,0,1,RJ,RS,RS
+763,18,2004-07-24,18:00,Sabado,Flamengo,Atletico-MG,,,,,-,raulino de oliveira,0,0,RJ,MG,-
+783,20,2004-08-01,16:00,Domingo,Flamengo,Palmeiras,,,,,Palmeiras,raulino de oliveira,0,1,RJ,SP,SP
+809,22,2004-08-08,16:00,Domingo,Flamengo,Sao Paulo,,,,,Flamengo,raulino de oliveira,1,0,RJ,SP,RJ
+831,24,2004-08-14,18:00,Sabado,Flamengo,Gremio,,,,,Flamengo,maracana,3,0,RJ,RS,RJ
+853,26,2004-08-21,16:00,Sabado,Flamengo,Parana,,,,,Flamengo,raulino de oliveira,2,1,RJ,PR,RJ
+885,28,2004-09-02,20:30,Quinta-feira,Flamengo,Vitoria,,,,,Flamengo,raulino de oliveira,2,0,RJ,BA,RJ
+917,31,2004-09-19,16:00,Domingo,Flamengo,Goias,,,,,Flamengo,raulino de oliveira,4,0,RJ,GO,RJ
+948,33,2004-09-29,21:50,Quarta-feira,Flamengo,Corinthians,,,,,-,maracana,0,0,RJ,SP,-
+983,36,2004-10-17,18:00,Domingo,Flamengo,Criciuma,,,,,Flamengo,raulino de oliveira,3,1,RJ,SC,RJ
+1006,38,2004-10-27,21:50,Quarta-feira,Flamengo,Santos,,,,,-,maracana,1,1,RJ,SP,-
+1023,40,2004-11-06,18:00,Sabado,Flamengo,Guarani,,,,,Flamengo,raulino de oliveira,1,0,RJ,SP,RJ
+1051,42,2004-11-21,16:00,Domingo,Flamengo,Botafogo-RJ,,,,,-,maracana,0,0,RJ,RJ,-
+1080,44,2004-12-05,18:00,Domingo,Flamengo,Coritiba,,,,,-,raulino de oliveira,0,0,RJ,PR,-
+1099,46,2004-12-19,16:00,Domingo,Flamengo,Cruzeiro,,,,,Flamengo,raulino de oliveira,6,2,RJ,MG,RJ
+1108,1,2005-04-23,18:10,Sabado,Flamengo,Cruzeiro,,,,,-,maracana,1,1,RJ,MG,-
+1147,4,2005-05-15,18:10,Domingo,Flamengo,Santos,,,,,Flamengo,luso brasileiro,2,1,RJ,SP,RJ
+1164,6,2005-05-29,16:00,Domingo,Flamengo,Fluminense,,,,,-,raulino de oliveira,0,0,RJ,RJ,-
+1185,8,2005-06-18,18:10,Sabado,Flamengo,Athletico-PR,,,,,-,luso brasileiro,1,1,RJ,PR,-
+1196,9,2005-06-25,18:10,Sabado,Flamengo,Brasiliense,,,,,Brasiliense,giulite coutinho,3,4,RJ,DF,DF
+1231,12,2005-07-17,16:00,Domingo,Flamengo,Vasco,,,,,Flamengo,raulino de oliveira,1,0,RJ,RJ,RJ
+1245,13,2005-07-21,20:30,Quinta-feira,Flamengo,Juventude,,,,,Juventude,luso brasileiro,3,4,RJ,RS,RS
+1267,15,2005-07-28,20:30,Quinta-feira,Flamengo,Palmeiras,,,,,-,luso brasileiro,0,0,RJ,SP,-
+1287,17,2005-08-03,21:45,Quarta-feira,Flamengo,Ponte Preta,,,,,Flamengo,luso brasileiro,1,0,RJ,SP,RJ
+1311,19,2005-08-11,20:30,Quinta-feira,Flamengo,Parana,,,,,-,luso brasileiro,1,1,RJ,PR,-
+1333,21,2005-08-21,18:10,Domingo,Flamengo,Paysandu,,,,,Flamengo,luso brasileiro,2,1,RJ,PA,RJ
+1351,23,2005-08-28,16:00,Domingo,Flamengo,Figueirense,,,,,-,luso brasileiro,2,2,RJ,SC,-
+1366,24,2005-09-08,20:30,Quinta-feira,Flamengo,Internacional,,,,,-,luso brasileiro,1,1,RJ,RS,-
+1383,26,2005-09-17,18:10,Sabado,Flamengo,Sao Caetano,,,,,Flamengo,luso brasileiro,2,0,RJ,SP,RJ
+1409,28,2005-09-25,16:00,Domingo,Flamengo,Corinthians,,,,,Corinthians,luso brasileiro,1,3,RJ,SP,SP
+1443,31,2005-10-11,20:30,Terça-feira,Flamengo,Atletico-MG,,,,,Atletico-MG,luso brasileiro,1,2,RJ,MG,MG
+1454,32,2005-10-16,16:00,Domingo,Flamengo,Sao Paulo,,,,,Sao Paulo,luso brasileiro,1,6,RJ,SP,SP
+1489,35,2005-10-31,20:30,Segunda-feira,Flamengo,Coritiba,,,,,Flamengo,luso brasileiro,2,1,RJ,PR,RJ
+1503,37,2005-11-06,16:00,Domingo,Flamengo,Botafogo-RJ,,,,,Flamengo,raulino de oliveira,3,1,RJ,RJ,RJ
+1524,39,2005-11-16,19:30,Quarta-feira,Flamengo,Fortaleza,,,,,Flamengo,luso brasileiro,3,0,RJ,CE,RJ
+1554,41,2005-11-27,16:00,Domingo,Flamengo,Goias,,,,,-,luso brasileiro,0,0,RJ,GO,-
+1583,2,2006-04-23,16:00,Domingo,Flamengo,Juventude,,,,,Flamengo,maracana,3,1,RJ,RS,RJ
+1604,4,2006-05-07,18:10,Domingo,Flamengo,Botafogo-RJ,,,,,Flamengo,maracana,1,0,RJ,RJ,RJ
+1614,5,2006-05-14,18:10,Domingo,Flamengo,Fortaleza,,,,,-,maracana,0,0,RJ,CE,-
+1633,7,2006-05-24,21:45,Quarta-feira,Flamengo,Santos,,,,,-,maracana,2,2,RJ,SP,-
+1653,9,2006-05-31,21:45,Quarta-feira,Flamengo,Palmeiras,,,,,Flamengo,maracana,2,1,RJ,SP,RJ
+1675,11,2006-07-13,20:30,Quinta-feira,Flamengo,Parana,,,,,Parana,raulino de oliveira,1,4,RJ,PR,PR
+1686,12,2006-07-16,18:10,Domingo,Flamengo,Vasco,,,,,Vasco,maracana,0,1,RJ,RJ,RJ
+1710,15,2006-08-05,18:10,Sabado,Flamengo,Goias,,,,,Flamengo,maracana,1,0,RJ,GO,RJ
+1720,16,2006-08-12,18:10,Sabado,Flamengo,Ponte Preta,,,,,-,maracana,0,0,RJ,SP,-
+1738,18,2006-08-19,18:10,Sabado,Flamengo,Gremio,,,,,Flamengo,maracana,1,0,RJ,RS,RJ
+1760,20,2006-08-27,16:00,Domingo,Flamengo,Sao Paulo,,,,,-,maracana,1,1,RJ,SP,-
+1778,22,2006-09-02,18:10,Sabado,Flamengo,Internacional,,,,,Internacional,maracana,1,2,RJ,RS,RS
+1815,25,2006-09-21,20:30,Quinta-feira,Flamengo,Cruzeiro,,,,,Flamengo,maracana,1,0,RJ,MG,RJ
+1830,27,2006-10-04,20:30,Quarta-feira,Flamengo,Fluminense,,,,,Flamengo,maracana,4,1,RJ,RJ,RJ
+1852,29,2006-10-15,16:00,Domingo,Flamengo,Corinthians,,,,,Flamengo,maracana,3,0,RJ,SP,RJ
+1879,32,2006-11-01,19:30,Quarta-feira,Flamengo,Santa Cruz,,,,,-,maracana,1,1,RJ,PE,-
+1888,33,2006-11-04,18:10,Sabado,Flamengo,Athletico-PR,,,,,Flamengo,maracana,1,0,RJ,PR,RJ
+1918,36,2006-11-18,18:10,Sabado,Flamengo,Figueirense,,,,,Figueirense,maracana,0,2,RJ,SC,SC
+1938,38,2006-12-02,18:10,Sabado,Flamengo,Sao Caetano,,,,,Flamengo,raulino de oliveira,4,1,RJ,SP,RJ
+1950,1,2007-05-13,16:00,Domingo,Flamengo,Palmeiras,,,,,Palmeiras,maracana,2,4,RJ,SP,SP
+1976,3,2007-05-27,18:10,Domingo,Flamengo,Botafogo-RJ,,,,,-,maracana,2,2,RJ,RJ,-
+2008,6,2007-06-16,18:10,Sabado,Flamengo,Internacional,,,,,-,maracana,2,2,RJ,RS,-
+2036,8,2007-08-23,20:30,Quinta-feira,Flamengo,Juventude,,,,,Flamengo,maracana,4,0,RJ,RS,RJ
+2056,10,2007-10-04,20:30,Quinta-feira,Flamengo,Sao Paulo,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+2004,12,2007-07-19,20:30,Quinta-feira,Flamengo,Parana,,,,,Parana,parque do sabia,1,2,RJ,PR,PR
+2090,14,2007-07-25,20:30,Quarta-feira,Flamengo,America-RN,,,,,Flamengo,mario helenio,3,1,RJ,RN,RJ
+2116,16,2007-09-12,20:30,Quarta-feira,Flamengo,Cruzeiro,,,,,Flamengo,maracana,3,1,RJ,MG,RJ
+2139,19,2007-08-11,18:10,Sabado,Flamengo,Nautico,,,,,Flamengo,maracana,2,1,RJ,PE,RJ
+2166,21,2007-08-26,18:10,Domingo,Flamengo,Goias,,,,,Flamengo,maracana,3,1,RJ,GO,RJ
+2178,23,2007-09-01,18:10,Sabado,Flamengo,Sport,,,,,-,maracana,1,1,RJ,PE,-
+2189,24,2007-09-05,20:30,Quarta-feira,Flamengo,Figueirense,,,,,Flamengo,maracana,4,1,RJ,SC,RJ
+2215,26,2007-09-16,18:10,Domingo,Flamengo,Vasco,,,,,-,maracana,1,1,RJ,RJ,-
+2229,28,2007-09-29,18:10,Sabado,Flamengo,Atletico-MG,,,,,Flamengo,maracana,1,0,RJ,MG,RJ
+2246,30,2007-10-07,18:10,Domingo,Flamengo,Fluminense,,,,,Fluminense,maracana,0,2,RJ,RJ,RJ
+2266,32,2007-10-21,18:10,Domingo,Flamengo,Gremio,,,,,Flamengo,maracana,2,0,RJ,RS,RJ
+2282,34,2007-10-31,21:45,Quarta-feira,Flamengo,Corinthians,,,,,Flamengo,maracana,2,1,RJ,SP,RJ
+2305,36,2007-11-11,18:10,Domingo,Flamengo,Santos,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+2313,37,2007-11-25,18:10,Domingo,Flamengo,Athletico-PR,,,,,Flamengo,maracana,2,0,RJ,PR,RJ
+2336,1,2008-05-11,18:10,Domingo,Flamengo,Santos,,,,,Flamengo,maracana,3,1,RJ,SP,RJ
+2348,3,2008-05-24,18:10,Sabado,Flamengo,Internacional,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+2368,5,2008-06-07,18:10,Sabado,Flamengo,Figueirense,,,,,Flamengo,maracana,5,0,RJ,SC,RJ
+2380,6,2008-06-14,16:10,Sabado,Flamengo,Sao Paulo,,,,,Sao Paulo,maracana,2,4,RJ,SP,SP
+2409,9,2008-07-05,18:10,Sabado,Flamengo,Nautico,,,,,Flamengo,maracana,3,0,RJ,PE,RJ
+2424,11,2008-07-06,18:10,Domingo,Flamengo,Vasco,,,,,Flamengo,maracana,3,1,RJ,RJ,RJ
+2464,13,2008-07-20,18:10,Domingo,Flamengo,Vitoria,,,,,Vitoria,maracana,0,1,RJ,BA,BA
+2475,15,2008-07-27,18:10,Domingo,Flamengo,Botafogo-RJ,,,,,-,maracana,0,0,RJ,RJ,-
+2492,17,2008-08-03,16:00,Domingo,Flamengo,Cruzeiro,,,,,Cruzeiro,maracana,1,2,RJ,MG,MG
+2507,19,2008-08-09,18:20,Sabado,Flamengo,Athletico-PR,,,,,Flamengo,maracana,1,0,RJ,PR,RJ
+2536,21,2008-08-21,20:30,Quinta-feira,Flamengo,Gremio,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+2556,23,2008-08-31,18:10,Domingo,Flamengo,Fluminense,,,,,-,maracana,2,2,RJ,RJ,-
+2586,26,2008-09-21,18:10,Domingo,Flamengo,Ipatinga,,,,,Flamengo,maracana,1,0,RJ,MG,RJ
+2588,27,2008-09-27,18:20,Sabado,Flamengo,Sport,,,,,Flamengo,maracana,2,1,RJ,PE,RJ
+2616,29,2008-10-11,18:20,Sabado,Flamengo,Atletico-MG,,,,,Atletico-MG,maracana,0,3,RJ,MG,MG
+2629,31,2008-10-23,20:30,Quinta-feira,Flamengo,Coritiba,,,,,Flamengo,maracana,5,0,RJ,PR,RJ
+2647,33,2008-11-01,18:20,Sabado,Flamengo,Portuguesa,,,,,-,maracana,2,2,RJ,SP,-
+2671,35,2008-11-16,17:00,Domingo,Flamengo,Palmeiras,,,,,Flamengo,maracana,5,2,RJ,SP,RJ
+2694,37,2008-11-30,17:00,Domingo,Flamengo,Goias,,,,,-,maracana,3,3,RJ,GO,-
+2719,2,2009-05-16,18:30,Sabado,Flamengo,Avai,,,,,-,maracana,0,0,RJ,SC,-
+2742,4,2009-05-31,16:00,Domingo,Flamengo,Athletico-PR,,,,,Flamengo,maracana,2,1,RJ,PR,RJ
+2776,7,2009-06-21,18:30,Domingo,Flamengo,Internacional,,,,,Flamengo,maracana,4,0,RJ,RS,RJ
+2789,9,2009-07-04,18:30,Sabado,Flamengo,Vitoria,,,,,Flamengo,engenhao,2,1,RJ,BA,RJ
+2811,11,2009-07-15,21:50,Quarta-feira,Flamengo,Palmeiras,,,,,Palmeiras,maracana,1,2,RJ,SP,SP
+2827,13,2009-07-22,19:30,Quarta-feira,Flamengo,Barueri,,,,,-,maracana,1,1,RJ,SP,-
+2855,15,2009-07-30,21:00,Quinta-feira,Flamengo,Atletico-MG,,,,,Flamengo,maracana,3,1,RJ,MG,RJ
+2859,16,2009-08-02,16:00,Domingo,Flamengo,Nautico,,,,,-,maracana,1,1,RJ,PE,-
+2880,18,2009-08-09,16:00,Domingo,Flamengo,Corinthians,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+2904,20,2009-08-20,21:00,Quinta-feira,Flamengo,Cruzeiro,,,,,Cruzeiro,maracana,1,2,RJ,MG,MG
+2919,22,2009-08-29,18:30,Sabado,Flamengo,Santo Andre,,,,,Flamengo,maracana,3,0,RJ,SP,RJ
+2938,24,2009-09-12,18:30,Sabado,Flamengo,Sport,,,,,Flamengo,maracana,3,0,RJ,PE,RJ
+2953,25,2009-09-20,18:30,Domingo,Flamengo,Coritiba,,,,,Flamengo,maracana,3,0,RJ,PR,RJ
+2974,27,2009-10-04,18:30,Domingo,Flamengo,Fluminense,,,,,Flamengo,maracana,2,0,RJ,RJ,RJ
+2988,29,2009-10-10,16:10,Sabado,Flamengo,Sao Paulo,,,,,Flamengo,maracana,2,1,RJ,SP,RJ
+3027,33,2009-10-31,18:30,Sabado,Flamengo,Santos,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+3066,36,2009-11-22,19:30,Domingo,Flamengo,Goias,,,,,-,maracana,0,0,RJ,GO,-
+3079,38,2009-12-06,17:00,Domingo,Flamengo,Gremio,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+3090,1,2010-05-09,16:00,Domingo,Flamengo,Sao Paulo,,,,,-,maracana,1,1,RJ,SP,-
+3116,3,2010-05-23,16:00,Domingo,Flamengo,Gremio Prudente,,,,,Flamengo,maracana,3,1,RJ,SP,RJ
+3128,5,2010-05-29,18:30,Sabado,Flamengo,Gremio,,,,,-,maracana,1,1,RJ,RS,-
+3148,7,2010-06-05,18:30,Sabado,Flamengo,Goias,,,,,Goias,maracana,1,2,RJ,GO,GO
+3160,8,2010-07-14,21:00,Quarta-feira,Flamengo,Botafogo-RJ,,,,,Flamengo,maracana,1,0,RJ,RJ,RJ
+3180,10,2010-07-21,21:00,Quarta-feira,Flamengo,Avai,,,,,-,maracana,1,1,RJ,SC,-
+3205,12,2010-08-01,18:30,Domingo,Flamengo,Vasco,,,,,-,maracana,0,0,RJ,RJ,-
+3217,14,2010-08-14,18:30,Sabado,Flamengo,Ceara,,,,,Flamengo,maracana,1,0,RJ,CE,RJ
+3245,16,2010-08-26,21:00,Quinta-feira,Flamengo,Atletico-MG,,,,,-,maracana,0,0,RJ,MG,-
+3270,19,2010-09-05,16:00,Domingo,Flamengo,Santos,,,,,-,maracana,0,0,RJ,SP,-
+3287,21,2010-09-11,18:30,Sabado,Flamengo,Vitoria,,,,,-,raulino de oliveira,2,2,RJ,BA,-
+3314,23,2010-09-19,18:30,Domingo,Flamengo,Fluminense,,,,,-,engenhao,3,3,RJ,RJ,-
+3331,25,2010-09-25,18:30,Sabado,Flamengo,Palmeiras,,,,,Palmeiras,engenhao,1,3,RJ,SP,SP
+3366,28,2010-10-07,21:00,Quinta-feira,Flamengo,Atletico-GO,,,,,Flamengo,raulino de oliveira,2,0,RJ,GO,RJ
+3377,30,2010-10-16,18:30,Sabado,Flamengo,Internacional,,,,,Flamengo,engenhao,3,0,RJ,RS,RJ
+3397,32,2010-10-27,22:00,Quarta-feira,Flamengo,Corinthians,,,,,-,engenhao,1,1,RJ,SP,-
+3426,34,2010-11-07,19:30,Domingo,Flamengo,Athletico-PR,,,,,Athletico-PR,raulino de oliveira,0,1,RJ,PR,PR
+3438,36,2010-11-20,19:30,Sabado,Flamengo,Guarani,,,,,Flamengo,engenhao,2,1,RJ,SP,RJ
+3449,37,2010-11-28,17:00,Domingo,Flamengo,Cruzeiro,,,,,Cruzeiro,raulino de oliveira,1,2,RJ,MG,MG
+3468,1,2011-05-21,18:30,Sabado,Flamengo,Avai,,,,,Flamengo,claudio moacyr,4,0,RJ,SC,RJ
+3491,3,2011-06-05,16:00,Domingo,Flamengo,Corinthians,,,,,-,engenhao,1,1,RJ,SP,-
+3513,5,2011-06-19,16:00,Domingo,Flamengo,Botafogo-RJ,,,,,-,engenhao,0,0,RJ,RJ,-
+3517,6,2011-06-25,18:30,Sabado,Flamengo,Atletico-MG,,,,,Flamengo,engenhao,4,1,RJ,MG,RJ
+3542,8,2011-07-06,21:50,Quarta-feira,Flamengo,Sao Paulo,,,,,Flamengo,engenhao,1,0,RJ,SP,RJ
+3581,11,2011-07-23,21:00,Sabado,Flamengo,Ceara,,,,,-,claudio moacyr,1,1,RJ,CE,-
+3587,13,2011-07-30,18:30,Sabado,Flamengo,Gremio,,,,,Flamengo,engenhao,2,0,RJ,RS,RJ
+3607,15,2011-08-06,18:30,Sabado,Flamengo,Coritiba,,,,,Flamengo,engenhao,1,0,RJ,PR,RJ
+3634,17,2011-08-18,21:00,Quinta-feira,Flamengo,Atletico-GO,,,,,Atletico-GO,engenhao,1,4,RJ,GO,GO
+3650,19,2011-08-28,16:00,Domingo,Flamengo,Vasco,,,,,-,engenhao,0,0,RJ,RJ,-
+3670,21,2011-09-04,16:00,Domingo,Flamengo,Bahia,,,,,Bahia,engenhao,1,3,RJ,BA,BA
+3694,23,2011-09-11,18:00,Domingo,Flamengo,Athletico-PR,,,,,Athletico-PR,claudio moacyr,1,2,RJ,PR,PR
+3719,26,2011-09-24,18:00,Sabado,Flamengo,America-MG,,,,,Flamengo,engenhao,2,1,RJ,MG,RJ
+3743,28,2011-10-09,16:00,Domingo,Flamengo,Fluminense,,,,,Flamengo,engenhao,3,2,RJ,RJ,RJ
+3753,29,2011-10-12,21:50,Quarta-feira,Flamengo,Palmeiras,,,,,-,engenhao,1,1,RJ,SP,-
+3776,31,2011-10-23,18:00,Domingo,Flamengo,Santos,,,,,-,engenhao,1,1,RJ,SP,-
+3792,33,2011-11-06,17:00,Domingo,Flamengo,Cruzeiro,,,,,Flamengo,engenhao,5,1,RJ,MG,RJ
+3815,35,2011-11-17,20:30,Quinta-feira,Flamengo,Figueirense,,,,,-,engenhao,0,0,RJ,SC,-
+3830,37,2011-11-27,17:00,Domingo,Flamengo,Internacional,,,,,Flamengo,claudio moacyr,1,0,RJ,RS,RJ
+3858,2,2012-05-26,18:30,Sabado,Flamengo,Internacional,,,,,-,engenhao,3,3,RJ,RS,-
+3877,4,2012-06-09,18:30,Sabado,Flamengo,Coritiba,,,,,Flamengo,engenhao,3,1,RJ,PR,RJ
+3892,5,2012-06-17,16:00,Domingo,Flamengo,Santos,,,,,Flamengo,engenhao,1,0,RJ,SP,RJ
+3914,7,2012-07-01,18:30,Domingo,Flamengo,Atletico-GO,,,,,Flamengo,engenhao,3,2,RJ,GO,RJ
+3943,10,2012-07-18,21:50,Quarta-feira,Flamengo,Corinthians,,,,,Corinthians,engenhao,0,3,RJ,SP,SP
+3965,12,2012-07-26,21:00,Quinta-feira,Flamengo,Portuguesa,,,,,-,engenhao,0,0,RJ,SP,-
+3986,14,2012-09-26,22:00,Quarta-feira,Flamengo,Atletico-MG,,,,,Flamengo,engenhao,2,1,RJ,MG,RJ
+4000,16,2012-08-11,21:00,Sabado,Flamengo,Nautico,,,,,Flamengo,raulino de oliveira,2,0,RJ,PE,RJ
+4026,18,2012-08-19,18:30,Domingo,Flamengo,Vasco,,,,,Flamengo,engenhao,1,0,RJ,RJ,RJ
+4045,20,2012-08-30,21:00,Quinta-feira,Flamengo,Sport,,,,,-,raulino de oliveira,1,1,RJ,PE,-
+4057,22,2012-09-05,19:30,Quarta-feira,Flamengo,Ponte Preta,,,,,Ponte Preta,raulino de oliveira,0,1,RJ,SP,SP
+4094,25,2012-09-16,18:30,Domingo,Flamengo,Gremio,,,,,-,engenhao,1,1,RJ,RS,-
+4112,27,2012-09-30,16:00,Domingo,Flamengo,Fluminense,,,,,Fluminense,engenhao,0,1,RJ,RJ,RJ
+4117,28,2012-10-04,21:00,Quinta-feira,Flamengo,Bahia,,,,,-,engenhao,0,0,RJ,BA,-
+4137,30,2012-10-13,18:30,Sabado,Flamengo,Cruzeiro,,,,,-,engenhao,1,1,RJ,MG,-
+4161,32,2012-10-21,16:00,Domingo,Flamengo,Sao Paulo,,,,,Flamengo,engenhao,1,0,RJ,SP,RJ
+4179,34,2012-11-03,21:00,Sabado,Flamengo,Figueirense,,,,,Flamengo,raulino de oliveira,1,0,RJ,SC,RJ
+4199,36,2012-11-18,17:00,Domingo,Flamengo,Palmeiras,,,,,-,raulino de oliveira,1,1,RJ,SP,-
+4218,38,2012-12-01,19:30,Sabado,Flamengo,Botafogo-RJ,,,,,-,engenhao,2,2,RJ,RJ,-
+4240,2,2013-05-29,21:00,Quarta-feira,Flamengo,Ponte Preta,,,,,Ponte Preta,juiz de fora,0,2,RJ,SP,SP
+4263,4,2013-06-05,22:00,Quarta-feira,Flamengo,Nautico,,,,,Nautico,orlando scarpelli,0,1,RJ,PE,PE
+4278,6,2013-07-06,18:30,Sabado,Flamengo,Coritiba,,,,,-,mane garrincha,2,2,RJ,PR,-
+4316,9,2013-07-28,18:30,Domingo,Flamengo,Botafogo-RJ,,,,,-,maracana,1,1,RJ,RJ,-
+4329,11,2013-08-04,16:00,Domingo,Flamengo,Atletico-MG,,,,,Flamengo,mane garrincha,3,0,RJ,MG,RJ
+4341,12,2013-08-07,21:00,Quarta-feira,Flamengo,Portuguesa,,,,,-,mane garrincha,1,1,RJ,SP,-
+4372,15,2013-08-18,16:00,Domingo,Flamengo,Sao Paulo,,,,,-,mane garrincha,0,0,RJ,SP,-
+4378,16,2013-08-24,18:30,Sabado,Flamengo,Gremio,,,,,Gremio,mane garrincha,0,1,RJ,RS,RS
+4398,18,2013-09-04,19:30,Quarta-feira,Flamengo,Vitoria,,,,,Flamengo,maracana,2,1,RJ,BA,RJ
+4425,20,2013-09-12,21:00,Quinta-feira,Flamengo,Santos,,,,,Flamengo,maracana,2,1,RJ,SP,RJ
+4444,22,2013-09-19,19:30,Quinta-feira,Flamengo,Athletico-PR,,,,,Athletico-PR,maracana,2,4,RJ,PR,PR
+4461,24,2013-09-29,16:00,Domingo,Flamengo,Criciuma,,,,,Flamengo,maracana,4,1,RJ,SC,RJ
+4481,26,2013-10-06,16:00,Domingo,Flamengo,Vasco,,,,,-,mane garrincha,1,1,RJ,RJ,-
+4496,27,2013-10-10,21:00,Quinta-feira,Flamengo,Internacional,,,,,Flamengo,maracana,2,1,RJ,RS,RJ
+4512,29,2013-10-16,21:50,Quarta-feira,Flamengo,Bahia,,,,,Flamengo,maracana,2,1,RJ,BA,RJ
+4546,32,2013-11-03,20:30,Domingo,Flamengo,Fluminense,,,,,Flamengo,maracana,1,0,RJ,RJ,RJ
+4549,33,2013-11-09,22:00,Sabado,Flamengo,Goias,,,,,-,maracana,1,1,RJ,GO,-
+4581,36,2013-11-24,18:00,Domingo,Flamengo,Corinthians,,,,,Flamengo,maracana,1,0,RJ,SP,RJ
+4597,38,2013-12-07,20:00,Sabado,Flamengo,Cruzeiro,,,,,-,maracana,1,1,RJ,MG,-
+4614,1,2014-04-20,18:28,Domingo,Flamengo,Goias,,,S. Drubscky de Campos,S. Drubscky de Campos,-,estadio nacional de brasilia,0,0,RJ,GO,-
+4634,3,2014-05-04,16:01,Domingo,Flamengo,Palmeiras,,,G. Kleina,G. Kleina,Flamengo,maracana,4,2,RJ,SP,RJ
+4651,5,2014-05-18,15:58,Domingo,Flamengo,Sao Paulo,,,M. Ramalho,M. Ramalho,Sao Paulo,maracana,0,2,RJ,SP,SP
+4658,6,2014-05-21,19:30,Quarta-feira,Flamengo,Bahia,,,M. dos Santos Gonçalves,M. dos Santos Gonçalves,-,moacyrzao,1,1,RJ,BA,-
+4685,8,2014-05-29,19:29,Quinta-feira,Flamengo,Figueirense,,,A. Ferreira,A. Ferreira,-,morumbi,1,1,RJ,SC,-
+4712,10,2014-07-16,21:59,Quarta-feira,Flamengo,Athletico-PR,,,D. Ghidoni Junior,D. Ghidoni Junior,Athletico-PR,moacyrzao,1,2,RJ,PR,PR
+4735,12,2014-07-27,18:30,Domingo,Flamengo,Botafogo-RJ,,,V. Carmo Mancini,V. Carmo Mancini,Flamengo,maracana,1,0,RJ,RJ,RJ
+4750,14,2014-08-10,16:00,Domingo,Flamengo,Sport,,,E. Baptista,E. Baptista,Flamengo,maracana,1,0,RJ,PE,RJ
+4773,16,2014-08-20,22:00,Quarta-feira,Flamengo,Atletico-MG,,,L. Culpi,L. Culpi,Flamengo,maracana,2,1,RJ,MG,RJ
+4798,19,2014-09-06,18:29,Sabado,Flamengo,Gremio,,,L. Scolari,L. Scolari,Gremio,maracana,0,1,RJ,RS,RS
+4822,21,2014-09-14,15:59,Domingo,Flamengo,Corinthians,,,L. Venker de Menezes,L. Venker de Menezes,Flamengo,maracana,1,0,RJ,SP,RJ
+4840,23,2014-09-21,16:00,Domingo,Flamengo,Fluminense,,,C. Borges dos Santos,C. Borges dos Santos,-,maracana,1,1,RJ,RJ,-
+4868,26,2014-10-04,16:20,Sabado,Flamengo,Santos,,,E. Alves Moreira,E. Alves Moreira,Santos,maracana,0,1,RJ,SP,SP
+4700,28,2014-10-12,16:00,Domingo,Flamengo,Cruzeiro,,,M. de Oliveira Santos,M. de Oliveira Santos,Flamengo,maracana,3,0,RJ,MG,RJ
+4899,30,2014-10-22,19:30,Quarta-feira,Flamengo,Internacional,,,A. da Silva Braga,A. da Silva Braga,Flamengo,maracana,2,0,RJ,RS,RJ
+4925,32,2014-11-02,19:28,Domingo,Flamengo,Chapecoense,,,J. da Silva,J. da Silva,Flamengo,maracana,3,0,RJ,SC,RJ
+4951,34,2014-11-16,17:00,Domingo,Flamengo,Coritiba,,,M. dos Santos Gonçalves,M. dos Santos Gonçalves,Flamengo,maracana,3,2,RJ,PR,RJ
+4960,36,2014-11-23,16:59,Domingo,Flamengo,Criciuma,,,L. Vieira,L. Vieira,-,castelao de sao luis,1,1,RJ,SC,-
+4969,37,2014-11-29,20:59,Sabado,Flamengo,Vitoria,,,N. da Silveira Júnior,N. da Silveira Júnior,Flamengo,arena da amazonia,4,0,RJ,BA,RJ
+5002,2,2015-05-17,16:02,Domingo,Flamengo,Sport,4-2-3-1,4-2-3-1,E. Baptista,E. Baptista,-,maracana,2,2,RJ,PE,-
+5025,4,2015-05-31,18:29,Domingo,Flamengo,Fluminense,4-2-3-1,4-2-3-1,E. Alves Moreira,E. Alves Moreira,Fluminense,maracana,2,3,RJ,RJ,RJ
+5038,6,2015-06-06,18:29,Sabado,Flamengo,Chapecoense,4-2-3-1,4-3-1-2,V. Eutrópio,V. Eutrópio,Flamengo,maracana,1,0,RJ,SC,RJ
+5059,8,2015-06-20,16:30,Sabado,Flamengo,Atletico-MG,4-2-3-1,4-1-4-1,L. Culpi,L. Culpi,Atletico-MG,maracana,0,2,RJ,MG,MG
+5095,11,2015-07-05,18:29,Domingo,Flamengo,Figueirense,4-2-3-1,4-4-2,A. Fucks,A. Fucks,Figueirense,maracana,1,2,RJ,SC,SC
+5112,13,2015-07-12,16:00,Domingo,Flamengo,Corinthians,4-1-4-1,4-2-3-1,A. Bacchi,A. Bacchi,Corinthians,maracana,0,3,RJ,SP,SP
+5118,14,2015-07-18,18:29,Sabado,Flamengo,Gremio,4-2-3-1,4-2-3-1,R. Machado Marques,R. Machado Marques,Flamengo,maracana,1,0,RJ,RS,RJ
+5145,16,2015-08-02,16:01,Domingo,Flamengo,Santos,4-2-3-1,4-2-3-1,D. Silvestre Júnior,D. Silvestre Júnior,-,maracana,2,2,RJ,SP,-
+5158,18,2015-08-12,19:30,Quarta-feira,Flamengo,Athletico-PR,4-2-3-1,4-2-3-1,M. Mendes,M. Mendes,Flamengo,maracana,3,2,RJ,PR,RJ
+5185,20,2015-08-23,16:01,Domingo,Flamengo,Sao Paulo,4-2-3-1,4-3-3,J. Osorio,J. Osorio,Flamengo,maracana,2,1,RJ,SP,RJ
+5200,22,2015-09-02,21:01,Quarta-feira,Flamengo,Avai,4-2-3-1,4-2-3-1,G. Kleina,G. Kleina,Flamengo,arena das dunas,3,0,RJ,SC,RJ
+5226,24,2015-09-10,21:00,Quinta-feira,Flamengo,Cruzeiro,4-2-3-1,4-3-3,L. Venker de Menezes,L. Venker de Menezes,Flamengo,maracana,2,0,RJ,MG,RJ
+5246,26,2015-09-17,21:00,Quinta-feira,Flamengo,Coritiba,4-2-3-1,4-5-1,N. da Silveira Júnior,N. da Silveira Júnior,Coritiba,estadio nacional de brasilia,0,2,RJ,PR,PR
+5261,28,2015-09-27,16:00,Domingo,Flamengo,Vasco,4-2-3-1,4-1-2-1-2,J. de Amorim Campos,J. de Amorim Campos,Vasco,maracana,1,2,RJ,RJ,RJ
+5271,29,2015-10-04,11:01,Domingo,Flamengo,Joinville,4-2-3-1,4-2-3-1,P. Lopes de Gusmão,P. Lopes de Gusmão,Flamengo,maracana,2,0,RJ,SC,RJ
+5292,31,2015-10-18,16:01,Domingo,Flamengo,Internacional,4-3-3,4-2-3-1,A. Fucks,A. Fucks,Internacional,maracana,0,1,RJ,RS,RS
+5322,34,2015-11-08,16:59,Domingo,Flamengo,Goias,4-1-4-1,4-2-3-1,D. Sérgio,D. Sérgio,Flamengo,maracana,4,1,RJ,GO,RJ
+5343,36,2015-11-22,18:01,Domingo,Flamengo,Ponte Preta,4-2-3-1,4-2-3-1,F. Moreira,F. Moreira,-,estadio nacional de brasilia,1,1,RJ,SP,-
+5358,38,2015-12-06,17:00,Domingo,Flamengo,Palmeiras,4-1-4-1,4-2-3-1,M. de Oliveira Santos,M. de Oliveira Santos,Palmeiras,maracana,1,2,RJ,SP,SP
+5368,1,2016-05-14,16:01,Sabado,Flamengo,Sport,4-3-3,4-2-3-1,O. de Oliveira Filho,O. de Oliveira Filho,Flamengo,estadio municipal general raulino de oliveira,1,0,RJ,PE,RJ
+5389,3,2016-05-25,20:59,Quarta-feira,Flamengo,Chapecoense,4-2-3-1,4-3-2-1,A. Ferreira,A. Ferreira,-,estadio municipal general raulino de oliveira,2,2,RJ,SC,-
+5416,5,2016-06-02,20:59,Quinta-feira,Flamengo,Vitoria,4-2-3-1,4-2-3-1,V. Carmo Mancini,V. Carmo Mancini,Flamengo,estadio municipal general raulino de oliveira,1,0,RJ,BA,RJ
+5424,6,2016-06-05,16:02,Domingo,Flamengo,Palmeiras,4-2-3-1,4-2-3-1,A. Stival,A. Stival,Palmeiras,estadio nacional de brasilia,1,2,RJ,SP,SP
+5453,9,2016-06-19,16:00,Domingo,Flamengo,Sao Paulo,4-2-3-1,4-2-3-1,E. Bauza,E. Bauza,-,estadio nacional de brasilia,2,2,RJ,SP,-
+5470,11,2016-06-26,16:00,Domingo,Flamengo,Fluminense,4-2-3-1,4-2-3-1,L. Culpi,L. Culpi,Fluminense,arena das dunas,1,2,RJ,RJ,RJ
+5477,12,2016-06-29,19:30,Quarta-feira,Flamengo,Internacional,4-2-3-1,4-2-3-1,A. Fucks,A. Fucks,Flamengo,kleber andrade,1,0,RJ,RS,RJ
+5501,14,2016-07-10,11:00,Domingo,Flamengo,Atletico-MG,4-2-3-1,4-2-3-1,M. de Oliveira Santos,M. de Oliveira Santos,Flamengo,estadio nacional de brasilia,2,0,RJ,MG,RJ
+5526,16,2016-07-25,20:00,Segunda-feira,Flamengo,America-MG,4-2-3-1,4-2-3-1,E. Alves Moreira,E. Alves Moreira,Flamengo,kleber andrade,2,1,RJ,MG,RJ
+5547,19,2016-08-06,18:30,Sabado,Flamengo,Athletico-PR,4-2-3-1,4-2-3-1,P. Autuori de Mello,P. Autuori de Mello,Flamengo,kleber andrade,1,0,RJ,PR,RJ
+5569,21,2016-08-21,11:01,Domingo,Flamengo,Gremio,4-2-3-1,4-2-3-1,R. Machado Marques,R. Machado Marques,Flamengo,estadio nacional de brasilia,2,1,RJ,RS,RJ
+5592,23,2016-09-07,21:47,Quarta-feira,Flamengo,Ponte Preta,4-2-3-1,4-1-4-1,E. Baptista,E. Baptista,Flamengo,kleber andrade,2,1,RJ,SP,RJ
+5618,26,2016-09-18,11:03,Domingo,Flamengo,Figueirense,4-2-3-1,4-2-3-1,T. Guimarães,T. Guimarães,Flamengo,estadio municipal paulo machado de carvalho,2,0,RJ,SC,RJ
+5634,27,2016-09-25,16:02,Domingo,Flamengo,Cruzeiro,4-2-3-1,4-2-3-1,L. Venker de Menezes,L. Venker de Menezes,Flamengo,kleber andrade,2,1,RJ,MG,RJ
+5654,29,2016-10-09,17:00,Domingo,Flamengo,Santa Cruz,4-2-3-1,4-2-3-1,D. Ghidoni Junior,D. Ghidoni Junior,Flamengo,estadio municipal paulo machado de carvalho,3,0,RJ,PE,RJ
+5679,32,2016-10-23,17:00,Domingo,Flamengo,Corinthians,4-2-3-1,4-1-4-1,O. de Oliveira Filho,O. de Oliveira Filho,-,maracana,2,2,RJ,SP,-
+5697,34,2016-11-05,17:00,Sabado,Flamengo,Botafogo-RJ,4-2-3-1,4-3-1-2,J. Ribeiro Ventura,J. Ribeiro Ventura,-,maracana,0,0,RJ,RJ,-
+5723,36,2016-11-20,19:29,Domingo,Flamengo,Coritiba,4-2-3-1,4-4-2,P. Carpegiani,P. Carpegiani,-,maracana,2,2,RJ,PR,-
+5732,37,2016-11-27,17:00,Domingo,Flamengo,Santos,4-2-3-1,4-2-3-1,D. Silvestre Júnior,D. Silvestre Júnior,Flamengo,maracana,2,0,RJ,SP,RJ
+5746,1,2017-05-13,16:01,Sabado,Flamengo,Atletico-MG,4-2-3-1,4-3-2-1,R. Machado Marques,R. Machado Marques,-,maracana,1,1,RJ,MG,-
+5779,4,2017-06-04,11:01,Domingo,Flamengo,Botafogo-RJ,4-2-3-1,4-1-4-1,J. Ribeiro Ventura,J. Ribeiro Ventura,-,estadio municipal general raulino de oliveira,0,0,RJ,RJ,-
+5810,7,2017-06-14,21:00,Quarta-feira,Flamengo,Ponte Preta,4-2-3-1,4-1-3-2,G. Kleina,G. Kleina,Flamengo,luso-brasileiro,2,0,RJ,SP,RJ
+5835,9,2017-06-22,21:00,Quinta-feira,Flamengo,Chapecoense,4-2-3-1,4-1-4-1,V. Carmo Mancini,V. Carmo Mancini,Flamengo,luso-brasileiro,5,1,RJ,SC,RJ
+5851,11,2017-07-02,16:01,Domingo,Flamengo,Sao Paulo,4-2-3-1,4-3-2-1,R. Ceni,R. Ceni,Flamengo,luso-brasileiro,2,0,RJ,SP,RJ
+5874,13,2017-07-13,19:31,Quinta-feira,Flamengo,Gremio,4-2-3-1,4-2-3-1,Renato Gaúcho,Renato Gaúcho,Gremio,luso-brasileiro,0,1,RJ,RS,RS
+5892,15,2017-07-19,21:45,Quarta-feira,Flamengo,Palmeiras,4-2-3-1,4-3-3,A. Stival,A. Stival,-,luso-brasileiro,2,2,RJ,SP,-
+5897,16,2017-07-22,19:00,Sabado,Flamengo,Coritiba,4-2-3-1,4-4-1-1,R. L. Martins Gomes,R. L. Martins Gomes,Flamengo,luso-brasileiro,2,1,RJ,PR,RJ
+5928,19,2017-08-06,11:01,Domingo,Flamengo,Vitoria,4-1-4-1,4-2-3-1,V. Carmo Mancini,V. Carmo Mancini,Vitoria,luso-brasileiro,0,2,RJ,BA,BA
+5947,21,2017-08-19,19:00,Sabado,Flamengo,Atletico-GO,4-2-3-1,4-2-3-1,J. P. Sanches,J. P. Sanches,Flamengo,luso-brasileiro,2,0,RJ,GO,RJ
+5961,22,2017-08-27,16:00,Domingo,Flamengo,Athletico-PR,4-2-3-1,4-2-3-1,F. Soares Pessoa,F. Soares Pessoa,Flamengo,luso-brasileiro,2,0,RJ,PR,RJ
+5983,24,2017-09-17,16:00,Domingo,Flamengo,Sport,4-2-3-1,4-3-3,V. Luxemburgo da Silva,V. Luxemburgo da Silva,Flamengo,luso-brasileiro,2,0,RJ,PE,RJ
+5986,25,2017-09-23,18:59,Sabado,Flamengo,Avai,4-2-3-1,4-2-3-1,C. dos Santos Oliveira,C. dos Santos Oliveira,-,luso-brasileiro,1,1,RJ,SC,-
+6023,27,2017-10-12,17:01,Quinta-feira,Flamengo,Fluminense,4-2-3-1,4-2-3-1,A. da Silva Braga,A. da Silva Braga,-,maracana,1,1,RJ,RJ,-
+6034,29,2017-10-19,21:00,Quinta-feira,Flamengo,Bahia,4-2-3-1,4-2-3-1,P. Carpegiani,P. Carpegiani,Flamengo,luso-brasileiro,4,1,RJ,BA,RJ
+6047,31,2017-10-28,19:00,Sabado,Flamengo,Vasco,4-2-3-1,4-2-3-1,J. Mannarino,J. Mannarino,-,maracana,0,0,RJ,RJ,-
+6071,33,2017-11-08,21:45,Quarta-feira,Flamengo,Cruzeiro,4-2-3-1,4-2-3-1,L. Venker de Menezes,L. Venker de Menezes,Flamengo,luso-brasileiro,2,0,RJ,MG,RJ
+6097,36,2017-11-19,17:00,Domingo,Flamengo,Corinthians,4-2-3-1,4-2-3-1,F. Carille,F. Carille,Flamengo,luso-brasileiro,3,0,RJ,SP,RJ
+6113,37,2017-11-26,19:00,Domingo,Flamengo,Santos,4-2-3-1,4-2-3-1,Elano,Elano,Santos,luso-brasileiro,1,2,RJ,SP,SP
+6137,2,2018-04-21,19:00,Sabado,Flamengo,America-MG,4-1-4-1,4-2-3-1,E. Alves Moreira,E. Alves Moreira,Flamengo,maracana,2,0,RJ,MG,RJ
+6159,4,2018-05-06,16:00,Domingo,Flamengo,Internacional,4-1-4-1,4-1-4-1,O. Hellmann,O. Hellmann,Flamengo,maracana,2,0,RJ,RS,RJ
+6177,6,2018-05-19,19:01,Sabado,Flamengo,Vasco,4-1-4-1,4-2-3-1,J. Mannarino,J. Mannarino,-,maracana,1,1,RJ,RJ,-
+6203,8,2018-05-31,16:00,Quinta-feira,Flamengo,Bahia,4-1-4-1,4-2-4-0,A. Ferreira,A. Ferreira,Flamengo,maracana,2,0,RJ,BA,RJ
+6210,9,2018-06-03,16:00,Domingo,Flamengo,Corinthians,4-1-4-1,4-2-4-0,O. Loss,O. Loss,Flamengo,maracana,1,0,RJ,SP,RJ
+6234,11,2018-06-10,19:00,Domingo,Flamengo,Parana,4-1-4-1,4-1-4-1,Ademir Fesan,Ademir Fesan,Flamengo,maracana,2,0,RJ,PR,RJ
+6250,13,2018-07-18,21:46,Quarta-feira,Flamengo,Sao Paulo,4-3-3,4-4-1-1,D. Aguirre Camblor,D. Aguirre Camblor,Sao Paulo,maracana,0,1,RJ,SP,SP
+6256,14,2018-07-21,19:00,Sabado,Flamengo,Botafogo-RJ,4-3-3,4-3-3,M. Dias de Castro,M. Dias de Castro,Flamengo,maracana,2,0,RJ,RJ,RJ
+6279,16,2018-07-29,16:00,Domingo,Flamengo,Sport,4-1-4-1,4-2-3-1,C. dos Santos Oliveira,C. dos Santos Oliveira,Flamengo,maracana,4,1,RJ,PE,RJ
+6311,18,2018-08-12,16:00,Domingo,Flamengo,Cruzeiro,4-1-4-1,4-2-3-1,L. Venker de Menezes,L. Venker de Menezes,Flamengo,maracana,1,0,RJ,MG,RJ
+6303,20,2018-08-23,19:30,Quinta-feira,Flamengo,Vitoria,4-1-4-1,4-3-2-1,P. Carpegiani,P. Carpegiani,Flamengo,maracana,1,0,RJ,BA,RJ
+6340,22,2018-09-02,11:01,Domingo,Flamengo,Ceara,4-3-3,4-2-3-1,L. Cirne Lima de Lorenzi,L. Cirne Lima de Lorenzi,Ceara,maracana,0,1,RJ,CE,CE
+6358,24,2018-09-08,21:27,Sabado,Flamengo,Chapecoense,4-2-3-1,4-1-4-1,A. Ferreira,A. Ferreira,Flamengo,maracana,2,0,RJ,SC,RJ
+6379,26,2018-09-23,16:00,Domingo,Flamengo,Atletico-MG,4-2-3-1,4-2-3-1,T. Mendes Larghi,T. Mendes Larghi,Flamengo,maracana,2,1,RJ,MG,RJ
+6406,29,2018-10-13,17:00,Sabado,Flamengo,Fluminense,4-2-3-1,3-4-2-1,M. de Oliveira Santos,M. de Oliveira Santos,Flamengo,maracana,3,0,RJ,RJ,RJ
+6432,31,2018-10-27,19:00,Sabado,Flamengo,Palmeiras,4-2-3-1,4-2-3-1,L. Scolari,L. Scolari,-,maracana,1,1,RJ,SP,-
+6463,34,2018-11-15,17:00,Quinta-feira,Flamengo,Santos,4-2-3-1,4-2-3-1,A. Stival,A. Stival,Flamengo,maracana,1,0,RJ,SP,RJ
+6480,36,2018-11-21,21:45,Quarta-feira,Flamengo,Gremio,4-2-3-1,4-2-3-1,Renato Gaúcho,Renato Gaúcho,Flamengo,maracana,2,0,RJ,RS,RJ
+6496,38,2018-12-01,19:00,Sabado,Flamengo,Athletico-PR,4-2-3-1,4-2-3-1,T. Retzalff Nunes,T. Retzalff Nunes,Athletico-PR,maracana,1,2,RJ,PR,PR
+6509,1,2019-04-27,21:00,Sabado,Flamengo,Cruzeiro,4-2-3-1,4-2-3-1,L. Venker de Menezes,L. Venker de Menezes,Flamengo,maracana,3,1,RJ,MG,RJ
+6539,4,2019-05-12,11:00,Domingo,Flamengo,Chapecoense,4-2-3-1,4-2-3-1,N. da Silveira Júnior,N. da Silveira Júnior,Flamengo,maracana,2,1,RJ,SC,RJ
+6558,6,2019-05-26,16:02,Domingo,Flamengo,Athletico-PR,4-1-4-1,4-4-2,T. Retzalff Nunes,T. Retzalff Nunes,Flamengo,maracana,3,2,RJ,PR,RJ
+6566,7,2019-06-01,16:01,Sabado,Flamengo,Fortaleza,4-2-3-1,4-4-2,R. Ceni,R. Ceni,Flamengo,estadio nilton santos,2,0,RJ,CE,RJ
+6600,10,2019-07-14,11:00,Domingo,Flamengo,Goias,4-1-3-2,4-2-3-1,C. dos Santos Oliveira,C. dos Santos Oliveira,Flamengo,maracana,6,1,RJ,GO,RJ
+6621,12,2019-07-28,15:59,Domingo,Flamengo,Botafogo-RJ,4-4-2,4-1-4-1,E. de Souza Barroca,E. de Souza Barroca,Flamengo,maracana,3,2,RJ,RJ,RJ
+6638,14,2019-08-10,18:59,Sabado,Flamengo,Gremio,4-2-2-2,4-2-3-1,Renato Gaúcho,Renato Gaúcho,Flamengo,maracana,3,1,RJ,RS,RJ
+6671,17,2019-09-01,16:00,Domingo,Flamengo,Palmeiras,4-2-3-1,4-1-4-1,L. Scolari,L. Scolari,Flamengo,maracana,3,0,RJ,SP,RJ
+6686,19,2019-09-14,17:01,Sabado,Flamengo,Santos,4-2-3-1,4-3-3,J. Sampaoli Moya,J. Sampaoli Moya,Flamengo,maracana,1,0,RJ,SP,RJ
+6708,21,2019-09-25,21:30,Quarta-feira,Flamengo,Internacional,4-2-3-1,4-3-3,O. Hellmann,O. Hellmann,Flamengo,maracana,3,1,RJ,RS,RJ
+6716,22,2019-09-28,19:00,Sabado,Flamengo,Sao Paulo,4-2-3-1,4-1-4-1,F. Diniz Silva,F. Diniz Silva,-,maracana,0,0,RJ,SP,-
+6745,24,2019-10-10,20:00,Quinta-feira,Flamengo,Atletico-MG,4-2-3-1,5-4-1,R. Marques Santana,R. Marques Santana,Flamengo,maracana,3,1,RJ,MG,RJ
+6771,27,2019-10-20,18:00,Domingo,Flamengo,Fluminense,4-2-2-2,4-2-4-0,M. de Oliveira,M. de Oliveira,Flamengo,maracana,2,0,RJ,RJ,RJ
+6785,28,2019-10-27,19:00,Domingo,Flamengo,CSA,4-1-3-2,4-1-4-1,A. Fucks,A. Fucks,Flamengo,maracana,1,0,RJ,AL,RJ
+6800,30,2019-11-03,16:00,Domingo,Flamengo,Corinthians,4-2-2-2,4-4-2,F. Carille,F. Carille,Flamengo,maracana,4,1,RJ,SP,RJ
+6821,32,2019-11-10,18:00,Domingo,Flamengo,Bahia,4-2-3-1,4-3-3,R. Machado Marques,R. Machado Marques,Flamengo,maracana,3,1,RJ,BA,RJ
+6826,34,2019-11-13,21:30,Quarta-feira,Flamengo,Vasco,4-2-3-1,4-1-2-1-2,V. Luxemburgo da Silva,V. Luxemburgo da Silva,-,maracana,4,4,RJ,RJ,-
+6850,35,2019-11-27,21:31,Quarta-feira,Flamengo,Ceara,4-2-3-1,4-5-1,A. Batista,A. Batista,Flamengo,maracana,4,1,RJ,CE,RJ
+6875,37,2019-12-05,20:03,Quinta-feira,Flamengo,Avai,4-2-3-1,5-4-1,E. Spinassé Camillato,E. Spinassé Camillato,Flamengo,maracana,6,1,RJ,SC,RJ
+6890,1,2020-08-09,16:00,Domingo,Flamengo,Atletico-MG,4-2-3-1,3-5-2,J. Sampaoli Moya,J. Sampaoli Moya,Atletico-MG,maracana,0,1,RJ,MG,MG
+6916,4,2020-08-19,19:15,Quarta-feira,Flamengo,Gremio,4-2-3-1,4-3-3,Renato Gaúcho,Renato Gaúcho,-,maracana,1,1,RJ,RS,-
+6929,5,2020-08-23,11:03,Domingo,Flamengo,Botafogo-RJ,4-4-2,5-4-1,P. Autuori de Mello,P. Autuori de Mello,-,maracana,1,1,RJ,RJ,-
+6966,8,2020-09-05,16:59,Sabado,Flamengo,Fortaleza,4-2-3-1,4-2-3-1,R. Ceni,R. Ceni,Flamengo,maracana,2,1,RJ,CE,RJ
+6945,11,2020-10-13,17:59,Terça-feira,Flamengo,Goias,4-2-3-1,4-3-3,E. Alves Moreira,E. Alves Moreira,Flamengo,maracana,2,1,RJ,GO,RJ
+7011,13,2020-10-04,16:00,Domingo,Flamengo,Athletico-PR,4-2-3-1,4-3-3,E. de Barros,E. de Barros,Flamengo,maracana,3,1,RJ,PR,RJ
+7017,14,2020-10-07,19:15,Quarta-feira,Flamengo,Sport,4-2-3-1,4-2-3-1,J. Ribeiro Ventura,J. Ribeiro Ventura,Flamengo,maracana,3,0,RJ,PE,RJ
+7042,16,2020-10-15,20:00,Quinta-feira,Flamengo,Bragantino,4-2-3-1,4-2-3-1,M. Nogueira Barbieri,M. Nogueira Barbieri,-,maracana,1,1,RJ,SP,-
+7070,19,2020-11-01,16:00,Domingo,Flamengo,Sao Paulo,4-2-3-1,4-4-2,F. Diniz Silva,F. Diniz Silva,Sao Paulo,maracana,1,4,RJ,SP,SP
+7093,21,2020-11-14,21:30,Sabado,Flamengo,Atletico-GO,4-4-2,4-2-3-1,M. Ribeiro Cabo,M. Ribeiro Cabo,-,maracana,1,1,RJ,GO,-
+7098,22,2020-11-21,19:00,Sabado,Flamengo,Coritiba,4-4-2,3-4-3,R. Marques Santana,R. Marques Santana,Flamengo,maracana,3,1,RJ,PR,RJ
+7132,25,2020-12-13,16:00,Domingo,Flamengo,Santos,4-4-2,4-2-3-1,A. Stival,A. Stival,Flamengo,maracana,4,1,RJ,SP,RJ
+7143,26,2020-12-20,18:14,Domingo,Flamengo,Bahia,4-4-2,4-1-4-1,L. Venker de Menezes,L. Venker de Menezes,Flamengo,maracana,4,3,RJ,BA,RJ
+7160,28,2021-01-06,21:30,Quarta-feira,Flamengo,Fluminense,4-4-2,4-2-3-1,A. dos Santos Ferraz,A. dos Santos Ferraz,Fluminense,maracana,1,2,RJ,RJ,RJ
+7170,29,2021-01-10,16:00,Domingo,Flamengo,Ceara,4-4-2,4-2-3-1,A. Ferreira,A. Ferreira,Ceara,maracana,0,2,RJ,CE,CE
+7192,31,2021-01-21,19:00,Quinta-feira,Flamengo,Palmeiras,4-4-2,4-1-4-1,A. Moreira Ferreira,A. Moreira Ferreira,Flamengo,estadio nacional de brasilia,2,0,RJ,SP,RJ
+7222,34,2021-02-04,20:59,Quinta-feira,Flamengo,Vasco,4-4-2,4-1-4-1,V. Luxemburgo da Silva,V. Luxemburgo da Silva,Flamengo,maracana,2,0,RJ,RJ,RJ
+7239,36,2021-02-14,16:00,Domingo,Flamengo,Corinthians,4-4-2,4-2-3-1,V. Carmo Mancini,V. Carmo Mancini,Flamengo,maracana,2,1,RJ,SP,RJ
+7250,37,2021-02-21,16:02,Domingo,Flamengo,Internacional,4-4-2,4-1-4-1,A. da Silva Braga,A. da Silva Braga,Flamengo,maracana,2,1,RJ,RS,RJ
+7270,1,2021-05-30,16:00,Domingo,Flamengo,Palmeiras,4-2-3-1,3-5-2,A. Moreira Ferreira,A. Moreira Ferreira,Flamengo,maracana,1,0,RJ,SP,RJ
+7290,3,2021-06-13,16:00,Domingo,Flamengo,America-MG,4-2-3-1,4-1-4-1,L. Cirne Lima de Lorenzi,L. Cirne Lima de Lorenzi,Flamengo,maracana,2,0,RJ,MG,RJ
+7306,5,2021-06-19,21:00,Sabado,Flamengo,Bragantino,4-2-3-1,4-2-3-1,C. Maldonado,C. Maldonado,Bragantino,maracana,2,3,RJ,SP,SP
+7318,6,2021-06-23,19:00,Quarta-feira,Flamengo,Fortaleza,4-4-2,3-4-1-2,J. Vojvoda,J. Vojvoda,Flamengo,maracana,2,1,RJ,CE,RJ
+7350,9,2021-07-04,16:01,Domingo,Flamengo,Fluminense,4-4-2,4-2-3-1,R. Machado Marques,R. Machado Marques,Fluminense,neo quimica arena,0,1,RJ,RJ,RJ
+7374,11,2021-07-11,18:15,Domingo,Flamengo,Chapecoense,4-2-2-2,3-4-3,J. Ribeiro Ventura,J. Ribeiro Ventura,Flamengo,maracana,2,1,RJ,SC,RJ
+7390,13,2021-07-25,16:00,Domingo,Flamengo,Sao Paulo,4-2-3-1,3-5-1-1,H. Crespo,H. Crespo,Flamengo,maracana,5,1,RJ,SP,RJ
+7414,15,2021-08-08,18:15,Domingo,Flamengo,Internacional,4-2-2-2,4-2-3-1,D. Aguirre Camblor,D. Aguirre Camblor,Internacional,maracana,0,4,RJ,RS,RS
+7419,16,2021-08-15,16:00,Domingo,Flamengo,Sport,4-4-2,4-2-3-1,U. Louzer Filho,U. Louzer Filho,Flamengo,estadio municipal general raulino de oliveira,2,0,RJ,PE,RJ
+7455,19,2021-11-05,21:31,Sexta-feira,Flamengo,Atletico-GO,4-4-2,4-2-3-1,E. de Souza Barroca,E. de Souza Barroca,Flamengo,maracana,2,0,RJ,GO,RJ
+7474,21,2021-09-19,20:30,Domingo,Flamengo,Gremio,4-2-3-1,4-2-3-1,L. Scolari,L. Scolari,Gremio,maracana,0,1,RJ,RS,RS
+7490,23,2021-10-03,16:00,Domingo,Flamengo,Athletico-PR,4-4-2,3-4-2-1,B. Lazaroni,B. Lazaroni,Flamengo,maracana,3,0,RJ,PR,RJ
+7520,26,2021-10-13,19:01,Quarta-feira,Flamengo,Juventude,4-2-3-1,3-4-1-2,M. dos Santos Gonçalves,M. dos Santos Gonçalves,Flamengo,maracana,3,1,RJ,RS,RJ
+7534,27,2021-10-17,20:30,Domingo,Flamengo,Cuiaba,4-2-3-1,4-4-2,J. de Amorim Campos,J. de Amorim Campos,-,maracana,0,0,RJ,MT,-
+7557,29,2021-10-30,19:01,Sabado,Flamengo,Atletico-MG,4-2-3-1,4-2-3-1,A. Stival,A. Stival,Flamengo,maracana,1,0,RJ,MG,RJ
+7575,31,2021-11-11,19:01,Quinta-feira,Flamengo,Bahia,4-2-3-1,4-2-3-1,A. Ferreira,A. Ferreira,Flamengo,maracana,3,0,RJ,BA,RJ
+7604,33,2021-11-17,21:30,Quarta-feira,Flamengo,Corinthians,4-3-3,4-3-3,S. Campos Junior,S. Campos Junior,Flamengo,maracana,1,0,RJ,SP,RJ
+7622,36,2021-11-11,20:00,Quinta-feira,Flamengo,Ceara,4-2-3-1,4-2-3-1,T. Retzalff Nunes,T. Retzalff Nunes,Flamengo,maracana,2,1,RJ,CE,RJ
+7634,37,2021-12-12,20:00,Domingo,Flamengo,Santos,4-4-2,3-4-2-1,F. Carille,F. Carille,Santos,maracana,0,1,RJ,SP,SP
